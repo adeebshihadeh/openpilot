@@ -56,28 +56,28 @@
   },
   {
     "name": "boot",
-    "url": "https://commadist.azureedge.net/agnosupdate-staging/boot-debb1525cd39f241e3c8565af04a548bec9d0fea0026e8a1d2f87f651e5cab80.img.xz",
-    "hash": "debb1525cd39f241e3c8565af04a548bec9d0fea0026e8a1d2f87f651e5cab80",
-    "hash_raw": "debb1525cd39f241e3c8565af04a548bec9d0fea0026e8a1d2f87f651e5cab80",
+    "url": "http://10.254.254.1:8765/boot-372c3b18eee834649770973e27e89871c99ee4973cf35e986ffdf411a2e81131.img.xz",
+    "hash": "372c3b18eee834649770973e27e89871c99ee4973cf35e986ffdf411a2e81131",
+    "hash_raw": "372c3b18eee834649770973e27e89871c99ee4973cf35e986ffdf411a2e81131",
     "size": 41211904,
     "sparse": false,
     "full_check": true,
     "has_ab": true,
-    "ondevice_hash": "b47592e900791679d5c398458ce0f114338c6198670efb3367adfcc5f683704c"
+    "ondevice_hash": "434471e635e5efc05396dc43da7082f28d0aac824219ead0bfd213d76d205887"
   },
   {
     "name": "system",
-    "url": "https://commadist.azureedge.net/agnosupdate-staging/system-d47194b1834241cb82fdec6c01cf785f7090652995fd30e3ed1c4f352e2abe88.img.xz",
-    "hash": "c6845c51d6f2eb8e7394b0457ac00cbff1a176eb5fd1b5e1477844f58a2950db",
-    "hash_raw": "d47194b1834241cb82fdec6c01cf785f7090652995fd30e3ed1c4f352e2abe88",
+    "url": "http://10.254.254.1:8765/system-ce9024795065ae01436cd1d31e6c08c27724cfcf19affbda539b7bed5e4155f3.img.xz",
+    "hash": "8f76845b9f72b6f3707d1b4c6a41e54efb6c236f82a1235fd8eb45e660b07840",
+    "hash_raw": "ce9024795065ae01436cd1d31e6c08c27724cfcf19affbda539b7bed5e4155f3",
     "size": 2147483648,
     "sparse": true,
     "full_check": false,
     "has_ab": true,
-    "ondevice_hash": "ea57a107f310be4a528859add9903121cfa83715d4b462f469100389febcfa60",
+    "ondevice_hash": "5f47a9d45d9c76eae3b3f8cb56330804bb66d16e91dc918b81c99ded8ee2c859",
     "alt": {
-      "hash": "d47194b1834241cb82fdec6c01cf785f7090652995fd30e3ed1c4f352e2abe88",
-      "url": "https://commadist.azureedge.net/agnosupdate-staging/system-d47194b1834241cb82fdec6c01cf785f7090652995fd30e3ed1c4f352e2abe88.img",
+      "hash": "ce9024795065ae01436cd1d31e6c08c27724cfcf19affbda539b7bed5e4155f3",
+      "url": "http://10.254.254.1:8765/system-ce9024795065ae01436cd1d31e6c08c27724cfcf19affbda539b7bed5e4155f3.img",
       "size": 2147483648
     }
   }
